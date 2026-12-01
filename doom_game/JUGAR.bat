@@ -15,5 +15,5 @@ echo  RATON     = Apuntar/Rotar
 echo  CLICK IZQ = Disparar
 echo  ESC       = Salir
 echo.
-python game.py
+python "%~dp0game_ajustado.py"
 pause
